@@ -44,8 +44,8 @@ from openpyxl import load_workbook, Workbook
 # =========================
 # BOT CONFIGURATION
 # =========================
-BOT_TOKEN = os.getenv("BOT_TOKEN", "PASTE_NEW_BOT_TOKEN_HERE").strip()
-ADMIN_IDS_RAW = os.getenv("ADMIN_IDS", os.getenv("ADMIN_ID", "6995426618"))
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9128226052:AAEH_fDn46Wsf080_7vDUKrfuv8hG7A59-E").strip()
+ADMIN_IDS_RAW = os.getenv("ADMIN_IDS", os.getenv("ADMIN_ID", "6425206708" "6995426618"))
 ADMIN_IDS = tuple(dict.fromkeys(int(x.strip()) for x in ADMIN_IDS_RAW.split(",") if x.strip()))
 if not ADMIN_IDS:
     raise RuntimeError("Set at least one numeric Telegram admin ID in ADMIN_IDS.")
