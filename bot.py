@@ -247,8 +247,8 @@ def ibtn(text, **kwargs):
         kwargs.pop("icon_custom_emoji_id", None)
         kwargs.pop("style", None)
         return _InlineKeyboardButton(text=text, **kwargs)
-TOKEN = "9066701981:AAH5EHD1ZxhmRK7nvwmsyMQzpemXgmmpY8k"
-ADMIN_ID = 6995426618
+TOKEN = "9128226052:AAEH_fDn46Wsf080_7vDUKrfuv8hG7A59-E"
+ADMIN_ID = 6425206708
 DB=os.getenv("DB_PATH","bot.db")
 FD=Path(os.getenv("FILES_DIR","uploads")); FD.mkdir(parents=True,exist_ok=True)
 if not TOKEN: raise RuntimeError("BOT_TOKEN is missing")
